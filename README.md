@@ -3,7 +3,7 @@
 Modern SaaS startup landing page built with Next.js 14 App Router, responsive design, animations. Ready to integrate MUI components.
 
 ### 🔗 Live Demo
-https://saa-s-landing-next-js-14-paan-git-15ceee-omar-khatabs-projects.vercel.app/
+https://saa-s-landing-next-js-wyx7-git-ver-3448ad-omar-khatabs-projects.vercel.app/
 
 ### 🛠️ Stack
 - Next.js
@@ -13,7 +13,7 @@ https://saa-s-landing-next-js-14-paan-git-15ceee-omar-khatabs-projects.vercel.ap
 - Animations
 
 ### ✨ Features
-- [x] Next.js 14 App Router
+- [x] Next.js App Router
 - [x] Responsive landing page
 - [x] Modern SaaS design
 - [x] Animations
