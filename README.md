@@ -1,4 +1,4 @@
-# SaaS Landing — Next.js 14
+# SaaS Landing — Next.js
 
 Modern SaaS startup landing page built with Next.js 14 App Router, responsive design, animations. Ready to integrate MUI components.
 
