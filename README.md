@@ -6,7 +6,7 @@ Modern SaaS startup landing page built with Next.js 14 App Router, responsive de
 https://saa-s-landing-next-js-14-paan-git-15ceee-omar-khatabs-projects.vercel.app/
 
 ### 🛠️ Stack
-- Next.js 14
+- Next.js
 - App Router
 - Tailwind CSS
 - Responsive Design
