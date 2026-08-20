@@ -1,0 +1,15 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0;
+    width: 100%;
+}
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
