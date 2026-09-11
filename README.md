@@ -8,7 +8,6 @@ https://saa-s-landing-next-js-wyx7-git-ver-3448ad-omar-khatabs-projects.vercel.a
 ### 🛠️ Stack
 - Next.js
 - App Router
-- Tailwind CSS
 - Responsive Design
 - Animations
 
